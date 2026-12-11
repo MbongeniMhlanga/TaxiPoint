@@ -211,14 +211,37 @@ The formal ERD is available here:
 
 ## 6.5 System analysis and UML diagrams
 
-The complete implementation-aligned documentation is available in [docs/system-analysis.md](docs/system-analysis.md). It includes:
+The complete implementation-aligned documentation is available in [docs/system-analysis.md](docs/system-analysis.md).
+
+### Use Cases
+
+Implemented use cases, actors, permissions, and endpoint traceability are documented in the system analysis document.
+
+### Use Case Diagram
+
+See the [Use Case Diagram](docs/system-analysis.md#2-use-case-diagram).
+
+### Activity Diagram
+
+See the [Activity Diagram](docs/system-analysis.md#3-activity-diagram-incident-reporting-and-live-update).
+
+### Entity Relationship Diagram (ERD)
+
+See the [Entity Relationship Diagram](docs/system-analysis.md#4-entity-relationship-diagram).
+
+The existing visual ERD is also available at [docs/database-structure.svg](docs/database-structure.svg).
+
+### Component Diagram
+
+See the [Component Diagram](docs/system-analysis.md#5-component-diagram).
+
+### Deployment Diagram
+
+See the [Deployment Diagram](docs/system-analysis.md#6-deployment-diagram).
+
+The system analysis document also includes:
 
 - implemented use cases and actor/permission boundaries
-- use-case diagram
-- incident-reporting activity diagram
-- source-level ERD, including favourites and moderation entities
-- component diagram
-- deployment diagram
 - web/mobile/backend feature traceability and documented gaps
 
 The diagrams are written in Mermaid so they can be rendered directly by GitHub, compatible IDEs, or Mermaid tooling.
