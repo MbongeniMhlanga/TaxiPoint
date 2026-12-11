@@ -209,6 +209,20 @@ The formal ERD is available here:
 - Enables moderation workflows
 - Designed for high read and moderate write workloads
 
+## 6.5 System analysis and UML diagrams
+
+The complete implementation-aligned documentation is available in [docs/system-analysis.md](docs/system-analysis.md). It includes:
+
+- implemented use cases and actor/permission boundaries
+- use-case diagram
+- incident-reporting activity diagram
+- source-level ERD, including favourites and moderation entities
+- component diagram
+- deployment diagram
+- web/mobile/backend feature traceability and documented gaps
+
+The diagrams are written in Mermaid so they can be rendered directly by GitHub, compatible IDEs, or Mermaid tooling.
+
 ---
 
 ## 7. Security Considerations
